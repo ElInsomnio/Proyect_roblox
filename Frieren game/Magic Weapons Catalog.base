@@ -1,0 +1,48 @@
+filters:
+  and:
+    - file.ext == "md"
+    - type == "magic_weapon"
+    - '!file.path.startsWith("Templates")'
+properties:
+  subtype:
+    displayName: Type
+  rarity:
+    displayName: Rarity
+  affinity:
+    displayName: Affinity
+  cast_speed:
+    displayName: Cast Speed
+  mana_efficiency:
+    displayName: Mana Save
+  melee_viability:
+    displayName: Melee Guard
+  vfx_palette:
+    displayName: VFX Palette
+  status:
+    displayName: Status
+views:
+  - type: table
+    name: All Magic Weapons & Foci
+    order:
+      - file.name
+      - subtype
+      - rarity
+      - affinity
+      - cast_speed
+      - mana_efficiency
+      - melee_viability
+      - status
+  - type: table
+    name: Rare, Epic & Mythic Foci
+    filters:
+      or:
+        - rarity == "Rare"
+        - rarity == "Epic"
+        - rarity == "Mythic"
+    order:
+      - file.name
+      - subtype
+      - rarity
+      - affinity
+      - cast_speed
+      - mana_efficiency

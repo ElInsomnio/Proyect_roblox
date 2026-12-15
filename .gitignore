@@ -1,0 +1,9 @@
+# Obsidian workspace & volatile state
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.obsidian/plugins/
+**/*.log
+
+# OS junk
+.DS_Store
+Thumbs.db

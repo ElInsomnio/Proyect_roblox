@@ -1,0 +1,43 @@
+filters:
+  and:
+    - file.ext == "md"
+    - type == "spell"
+properties:
+  element:
+    displayName: Element
+  role:
+    displayName: Role
+  tier:
+    displayName: Tier
+  mana_cost:
+    displayName: Mana
+  cast_time:
+    displayName: Cast
+  cooldown:
+    displayName: CD
+  vfx_palette:
+    displayName: VFX Palette
+  status:
+    displayName: Status
+views:
+  - type: table
+    name: All Spells
+    order:
+      - file.name
+      - element
+      - role
+      - tier
+      - mana_cost
+      - cast_time
+      - cooldown
+      - vfx_palette
+      - status
+  - type: table
+    name: Prototype Ready (Phase 1)
+    filters: status == "prototype_ready"
+    order:
+      - file.name
+      - element
+      - role
+      - mana_cost
+      - vfx_palette

@@ -1,0 +1,29 @@
+filters:
+  and:
+    - file.ext == "md"
+    - type == "element"
+    - '!file.path.startsWith("Templates")'
+properties:
+  tier:
+    displayName: Tier
+  role:
+    displayName: Role
+  vfx_palette:
+    displayName: VFX Palette
+  vfx_geometry:
+    displayName: Rune Geometry
+  countered_by:
+    displayName: Countered By
+  status:
+    displayName: Status
+views:
+  - type: table
+    name: All Elements
+    order:
+      - file.name
+      - tier
+      - role
+      - vfx_palette
+      - vfx_geometry
+      - countered_by
+      - status

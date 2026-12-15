@@ -1,0 +1,43 @@
+filters:
+  and:
+    - file.ext == "md"
+    - type == "melee_weapon"
+    - '!file.path.startsWith("Templates")'
+properties:
+  family:
+    displayName: Family
+  rarity:
+    displayName: Rarity
+  scaling:
+    displayName: Scaling
+  speed:
+    displayName: Speed
+  reach:
+    displayName: Reach
+  posture_damage:
+    displayName: Posture
+  barrier_damage:
+    displayName: vs Barrier
+  status:
+    displayName: Status
+views:
+  - type: table
+    name: All Melee Weapons
+    order:
+      - file.name
+      - family
+      - rarity
+      - scaling
+      - speed
+      - reach
+      - posture_damage
+      - barrier_damage
+      - status
+  - type: table
+    name: Agile vs Heavy Breakdown
+    order:
+      - file.name
+      - scaling
+      - speed
+      - barrier_damage
+      - rarity

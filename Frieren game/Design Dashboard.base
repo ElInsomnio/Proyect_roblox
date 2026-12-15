@@ -1,0 +1,33 @@
+filters:
+  and:
+    - file.ext == "md"
+    - '!file.path.startsWith("Templates")'
+properties:
+  type:
+    displayName: Type
+  category:
+    displayName: Category
+  status:
+    displayName: Status
+  priority:
+    displayName: Priority
+views:
+  - type: table
+    name: All GDD Documents
+    order:
+      - file.name
+      - type
+      - category
+      - priority
+      - status
+  - type: table
+    name: Critical & High Priority
+    filters:
+      or:
+        - priority == "critical"
+        - priority == "high"
+    order:
+      - file.name
+      - category
+      - priority
+      - status
