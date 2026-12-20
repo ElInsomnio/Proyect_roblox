@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/emberveil_twin_kris.jpg)
 - **Model & Rarity Variants:** Rare features wavy, flame-profiled dark obsidian blades with brass-winged guards and crimson cord grips. Higher tiers add glowing ember-orange veins running through the wavy blade spines and smoldering ash particles at the tips.
 - **Slash Trails & Impact VFX:** Razor-thin twin ember-orange arc ribbons + hot cinder sparks and faint heat-haze bursts on hits.
 - **SFX Signature:** Rapid twin *shing-shing* slices and soft crackling ember sizzles.

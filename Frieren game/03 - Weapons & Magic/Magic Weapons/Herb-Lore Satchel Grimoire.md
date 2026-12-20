@@ -40,6 +40,7 @@ tags:
 ---
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Magic/herb_lore_satchel_grimoire.jpg)
 - **3D Model Silhouette:** A thick, supple moss-green leather field-grimoire bound with brass corner-studs and a hemp bookmark cord. Pressed dried ferns peek out between deckled parchment pages, with a glowing emerald-lime wax seal on the clasp.
 - **Cast Trail / Idle Aura:** Tiny emerald-lime leaf motes drift from the open pages during casting.
 - **SFX Signature:** Crisp parchment page rustle and soft herbal chime.

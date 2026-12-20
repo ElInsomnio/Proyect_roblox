@@ -42,6 +42,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/aetherium_sun_lance.jpg)
 - **Model & Rarity Variants:** Mythic features a fluted ivory-pearl shaft banded in polished solar gold, a winged sunburst cross-collar, and a long three-edged golden-steel lance tip housing a suspended glowing aetherium crystal core.
 - **Slash Trails & Impact VFX:** Brilliant solar-gold lance streaks with ivory-white core lines + radiant starburst flares on sweetspot impacts.
 - **SFX Signature:** Harmonic crystalline *chime* layered over supersonic air-piercing *cracks*.

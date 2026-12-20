@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/frostbite_executioner.jpg)
 - **Model & Rarity Variants:** Rare features a thick, crescent-bearded glacial steel axe head with a frosted bevel, mounted on a reinforced dark-ash haft with iron langets. Epic/Mythic trims add icicle-like spine serrations and pulsing frost-blue runes etched across the cheek plates.
 - **Slash Trails & Impact VFX:** Broad pale-ice ribbon arcs trailing crystalline snow-sparks + shattered ice-shard particles on heavy impacts.
 - **SFX Signature:** Deep wind-shearing *whoosh* followed by a heavy metallic *crunch* and crystalline frost chime.

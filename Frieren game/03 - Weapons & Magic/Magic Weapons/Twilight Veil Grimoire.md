@@ -40,6 +40,7 @@ tags:
 ---
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Magic/twilight_veil_grimoire.jpg)
 - **3D Model Silhouette:** A slender, matte-black sharkskin-bound grimoire with tarnished silver crescent clasps. The dark grey pages bear glowing obsidian-violet silver-ink diagrams that float slightly above the paper when opened.
 - **Cast Trail / Idle Aura:** Wispy violet-black smoke curls upward from the book's spine.
 - **SFX Signature:** Whispering parchment rustle and muted velvet thump.
