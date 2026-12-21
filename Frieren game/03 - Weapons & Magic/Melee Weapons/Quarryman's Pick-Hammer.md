@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/quarrymans_pick_hammer.jpg)
 - **Model & Rarity Variants:** Common sports a rough-cast iron block head with a flat checkered striking face on one side and a curved miner's pick on the reverse, mounted on a thick hickory haft. Higher tiers add steel cheek-plates, copper rivets, and rust-orange heat lines glowing along the pick spine.
 - **Slash Trails & Impact VFX:** Heavy charcoal motion blur trails + orange-red spark bursts and stone rubble chips on ground slams.
 - **SFX Signature:** Resonant, bone-rattling iron *clunk* and crunching rock-shatter impact.

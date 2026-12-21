@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/silvercrest_rapier.jpg)
 - **Model & Rarity Variants:** Uncommon has a slender triangular-section silver-steel blade and a swept-bar steel cup hilt. Rare/Epic variants add filigree silver cresting on the guard and glowing ice-cyan runes along the ricasso.
 - **Slash Trails & Impact VFX:** Razor-thin ice-cyan thrust streaks and pinpoint star-flare sparks on impact.
 - **SFX Signature:** Whip-fast air *zip* and clean, high-frequency crystalline *ting* on hits.

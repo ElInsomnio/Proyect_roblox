@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/thornbound_reaper.jpg)
 - **Model & Rarity Variants:** Epic features a long curved dark-ironwood snath wrapped in hammered bronze thorn-bands and a sweeping, needle-tipped blackened-steel scythe blade. Mythic variants illuminate the thorn-vein engravings along the blade spine in briar-emerald light.
 - **Slash Trails & Impact VFX:** Wide dark-bronze crescent trails laced with glowing briar-emerald thorn sparks and swirling leaf-ash motes.
 - **SFX Signature:** Sinister, whistling blade *slice* and dry metallic *rasp* on hooking hits.

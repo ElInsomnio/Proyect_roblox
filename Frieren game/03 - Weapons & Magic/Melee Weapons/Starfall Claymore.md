@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/starfall_claymore.jpg)
 - **Model & Rarity Variants:** Epic features a broad midnight-indigo meteoric steel blade with twin golden fullers, quatrefoil-tipped angled claymore crossguard, and a starburst pommel. Mythic trims ignite the central blade spine with glowing starlight-gold constellation runes.
 - **Slash Trails & Impact VFX:** Wide midnight-indigo sweep ribbons speckled with golden stardust + radiating starlight shock-rings on slams.
 - **SFX Signature:** Resonant, deep celestial *hum* layered under heavy steel-cutting *whooshes*.

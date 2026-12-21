@@ -42,6 +42,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/voidglass_sovereign_blade.jpg)
 - **Model & Rarity Variants:** Mythic features a faceted, semi-translucent dark-violet glass blade reinforced by a sleek silver-titanium spine, an asymmetric swept wing-guard, and a floating shard pommel bound by pale-magenta light.
 - **Slash Trails & Impact VFX:** Sharp prismatic violet-and-magenta glass-ribbon arcs + crystalline shatter-spark bursts on hit.
 - **SFX Signature:** Musical, glass-harp *ring* on swings followed by crisp crystal-shatter *tinkles*.

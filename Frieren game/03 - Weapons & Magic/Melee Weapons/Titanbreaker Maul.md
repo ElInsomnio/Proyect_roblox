@@ -42,6 +42,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/titanbreaker_maul.jpg)
 - **Model & Rarity Variants:** Massive octagonal hammered-steel head inlaid with glowing ochre runic rings on an iron-reinforced haft.
 - **Slash Trails & Impact VFX:** Heavy air-compression arcs + circular ground crater decals and flying pebble debris on slams.
 - **SFX Signature:** Deafening metallic bell-thud and deep sub-bass ground tremor.

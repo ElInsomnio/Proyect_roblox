@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/militia_pike.jpg)
 - **Model & Rarity Variants:** Common has a scarred oak shaft bound with riveted iron collars and a diamond-section forged spearhead. Higher tiers add brass langets along the shaft, a winged lug crosspiece beneath the blade, and warm amber-glowingetched bands near the socket.
 - **Slash Trails & Impact VFX:** Narrow directional wind-cones on thrusts and a dusty amber shock-ring on sweetspot hits.
 - **SFX Signature:** Heavy wooden shaft *thrum* followed by a sharp metallic spear-point *pierce*.

@@ -42,6 +42,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/shadowfang_twin_daggers.jpg)
 - **Model & Rarity Variants:** Matched reverse-grip dark steel daggers with scarlet silk cord wraps.
 - **Slash Trails & Impact VFX:** Short, sharp X-shaped indigo-scarlet cross flashes on every twin hit.
 - **SFX Signature:** Rapid knife-slice zings and crisp twin-blade clinks.

@@ -42,6 +42,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/oathbound_relic_blade.jpg)
 - **Model & Rarity Variants:** Ornate silver-and-gold crossguard sword with a hollow starlight diamond set above the ricasso and subtle etched runes along the blade.
 - **Slash Trails & Impact VFX:** Clean dawn-gold and celestial-azure `Trail` arcs with crisp radial parry rings.
 - **SFX Signature:** Pure harmonic steel chime on draw and resonant crystalline ring on parry.

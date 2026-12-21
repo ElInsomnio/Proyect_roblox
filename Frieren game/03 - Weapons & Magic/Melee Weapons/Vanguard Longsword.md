@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/vanguard_longsword.jpg)
 - **Model & Rarity Variants:** Classic crossguard blade with blue-wrapped grip; higher forge tiers add gold fuller runes and gleaming silver edges.
 - **Slash Trails & Impact VFX:** Clean white-azure arc ribbons (`Trail`), crisp spark bursts on metal/shield clash.
 - **SFX Signature:** Classic resonant steel draw, clean air cuts, and ringing parry clangs.

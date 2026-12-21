@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/coppervine_whip_blade.jpg)
 - **Model & Rarity Variants:** Uncommon features interlocking leaf-shaped copper segments linked by an internal braided steel cable, with a thorny-bronze knuckle guard. Higher tiers add oxidized verdigris-glowing spine seams and a jade-capped counterweight pommel.
 - **Slash Trails & Impact VFX:** Whip-like ribbon arcs in tarnished copper with crackling verdigris-green spark flecks at the tip.
 - **SFX Signature:** Sharp metallic *clack-whip* as segments lock and unlock, ending in a crisp snap.

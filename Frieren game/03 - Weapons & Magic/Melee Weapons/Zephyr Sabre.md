@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/zephyr_sabre.jpg)
 - **Model & Rarity Variants:** Common uses brushed steel + leather basket hilt; Rare/Epic variants add etched silver guard filigree and faint blue fuller glow.
 - **Slash Trails & Impact VFX:** Razor-thin white crescent `Trail` ribbons with tight air-slice sparks.
 - **SFX Signature:** Crisp high-pitched steel swishes and snappy rapier rings.

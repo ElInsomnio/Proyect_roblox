@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/tempest_chain_cestus.jpg)
 - **Model & Rarity Variants:** Epic features articulated gunmetal-steel knuckle plates, heavy brass forearm bracers, and thick storm-iron chains coiled tightly around the wrists. Mythic variants illuminate the knuckle vents and chain links with crackling storm-blue arcs.
 - **Slash Trails & Impact VFX:** Concussive air-ring shockwaves + storm-blue electric arc sparks on heavy punches.
 - **SFX Signature:** Heavy clanking chain *rattle* followed by thunderous *boom* impacts.
