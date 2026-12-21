@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/stoneguard_buckler_flanged_mace.jpg)
 - **Model & Rarity Variants:** Uncommon features a slate-iron six-flanged mace with a riveted leather grip alongside a domed steel-rimmed buckler with a central boss. Higher tiers add brass trim, embossed stone-arch motifs, and warm gold runes pulsing along the shield rim.
 - **Slash Trails & Impact VFX:** Blunt slate-grey arc blurs + warm gold shock-rings on shield bashes and mace impacts.
 - **SFX Signature:** Heavy iron *clang* on shield blocks and deep, metallic *thud* on mace strikes.
