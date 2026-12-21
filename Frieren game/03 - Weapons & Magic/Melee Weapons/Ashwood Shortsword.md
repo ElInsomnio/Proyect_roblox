@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/ashwood_shortsword.jpg)
 - **Model & Rarity Variants:** Common features a matte brushed-iron leaf blade with a cord-wrapped ashwood grip and simple bronze disc pommel. Uncommon/Rare variants add a fuller groove with subtle silver inlay and a notched handguard; Mythic trims replace the cord with braided silver wire and a faintly glowing pale-blue guard crest.
 - **Slash Trails & Impact VFX:** Thin, crisp silver-white arc ribbons with tiny ash-grey dust motes on hit.
 - **SFX Signature:** Crisp, high-pitched steel *shing* and light wooden-hilt rattle on blocks.

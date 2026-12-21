@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Magic/sunken_astrolabe_orb.jpg)
 - **3D Model Silhouette:** A palm-sized, hand-blown deep-indigo glass orb suspended inside two interlocking, patina-stained brass astrolabe rings that slowly counter-rotate above the caster's open palm. A tiny frozen star-cluster glows at the sphere's core.
 - **Cast Trail / Idle Aura:** Faint constellation dots and frost-blue starlight orbit the rotating brass rings.
 - **SFX Signature:** Delicate clockwork brass ticking blended with a cold glass resonance.

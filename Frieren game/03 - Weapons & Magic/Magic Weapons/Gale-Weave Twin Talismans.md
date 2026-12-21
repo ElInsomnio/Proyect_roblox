@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Magic/gale_weave_twin_talismans.jpg)
 - **3D Model Silhouette:** Two sleek 14-inch asymmetrical wands carved from pale horn and celadon jade, each featuring a slotted ring pommel trailing a flowing ivory silk talisman ribbon with glowing teal stitch-runes.
 - **Cast Trail / Idle Aura:** Both silk ribbons billow in an unseen breeze, leaving faint celadon air-ribbons on swing.
 - **SFX Signature:** Whip-like silk snap and dual harmonic flute whistles.

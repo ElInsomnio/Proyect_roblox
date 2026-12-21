@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Magic/sun_crest_martyrs_crozier.jpg)
 - **3D Model Silhouette:** A fluted ivory-enamel and brushed-gold shaft rising into a sweeping sunburst crescent crook. Suspended inside the crescent hangs a perforated gold censer housing a blazing solar-gold flame crystal.
 - **Cast Trail / Idle Aura:** Warm golden embers and soft sunbeam motes drift from the suspended censer.
 - **SFX Signature:** Resonant cathedral bronze chime and roaring torch whoosh.

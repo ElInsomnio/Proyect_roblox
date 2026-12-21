@@ -43,6 +43,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/runic_chain_gauntlets.jpg)
 - **Model & Rarity Variants:** Heavy articulated knuckle-gauntlets strapped with glowing cyan-inlaid iron links wrapped around the forearms.
 - **Slash Trails & Impact VFX:** Segmented `Beam` chain link stretching from forearm to fist hook + punch shockwave cones and chain-link spark bursts.
 - **SFX Signature:** Heavy metallic chain rattle, snapping iron lock, and punchy brawler thuds.

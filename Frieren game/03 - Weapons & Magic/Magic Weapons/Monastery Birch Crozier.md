@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Magic/monastery_birch_crozier.jpg)
 - **3D Model Silhouette:** A tall pale birchwood staff curving at the top into a smooth, asymmetrical shepherd's hook. A small pewter bell and a polished amber bead hang from a twine knot beneath the curve.
 - **Cast Trail / Idle Aura:** Warm amber-gold dust motes sway gently beneath the hanging bell.
 - **SFX Signature:** Soft wooden thud and a clear, gentle pewter bell chime.

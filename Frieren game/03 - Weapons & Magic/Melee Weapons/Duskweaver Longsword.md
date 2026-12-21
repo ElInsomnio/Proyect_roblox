@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/duskweaver_longsword.jpg)
 - **Model & Rarity Variants:** Rare features a dark pewter-silver double-edged blade with a deep central fuller, angled gothic crossguard, and ribbed violet-leather grip. Higher tiers add silver wire filigree and glowing dusk-violet runes along the fuller.
 - **Slash Trails & Impact VFX:** Smooth pewter-silver slash ribbons edged in dusk-violet with subtle twilight spark motes on hit.
 - **SFX Signature:** Crisp, resonant longsword *sing* and clean metallic parry *ring*.

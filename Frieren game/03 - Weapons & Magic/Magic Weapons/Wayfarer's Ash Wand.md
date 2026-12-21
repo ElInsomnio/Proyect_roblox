@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Magic/wayfarers_ash_wand.jpg)
 - **3D Model Silhouette:** A 16-inch tapered pale ashwood rod with a spiral-carved grip wrapped in worn tan leather. The tip ends in a split swallowtail brass collar holding a tiny teardrop sea-glass bead.
 - **Cast Trail / Idle Aura:** Soft sage-green wind wisps curl around the sea-glass tip whenever the wielder is sprinting.
 - **SFX Signature:** Crisp wood-whistle snap and light glass chime.

@@ -42,6 +42,7 @@ tags:
 ---
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Magic/onyx_eclipse_dual_wands.jpg)
 - **3D Model Silhouette:** Two mismatched yet complementary 15-inch wands carved from glossy black star-onyx and inlaid with void-platinum filigree. The left wand ends in a dark crescent-moon cradle with a violet eclipse core; the right wand ends in a split starburst crown with a pale-gold corona pearl.
 - **Cast Trail / Idle Aura:** Orbiting micro-rings of violet shadow and pale starlight twine together when both wands are drawn.
 - **SFX Signature:** Deep sub-harmonic crystal hum and crisp dual-starlight chime.

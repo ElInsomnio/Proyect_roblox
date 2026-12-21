@@ -42,6 +42,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/crescent_war_scythe.jpg)
 - **Model & Rarity Variants:** Curved obsidian-steel crescent blade mounted on a counterweighted metal pole with hanging chain charms.
 - **Slash Trails & Impact VFX:** Wide moonlit-silver crescent `Trails` edged in faint plum-crimson bleed sparks.
 - **SFX Signature:** Chilling singing-steel scythe whistles and taut chain rattles.

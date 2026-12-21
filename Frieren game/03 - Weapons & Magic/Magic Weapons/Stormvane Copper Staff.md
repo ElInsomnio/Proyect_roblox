@@ -40,6 +40,7 @@ tags:
 ---
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Magic/stormvane_copper_staff.jpg)
 - **3D Model Silhouette:** A slender dark-ash shaft wrapped in coiled copper wire and ceramic insulator rings, crowned by a weathervane-shaped twin copper fork with a buzzing electric-teal fulgurite spike at the center.
 - **Cast Trail / Idle Aura:** Hair-thin electric-teal sparks arc intermittently between the two copper tines.
 - **SFX Signature:** Sharp static snap and resonant copper tuning-fork hum.

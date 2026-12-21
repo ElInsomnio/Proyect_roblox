@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Magic/quarrymans_basalt_baton.jpg)
 - **3D Model Silhouette:** A thick octagonal ironwood shaft banded with riveted iron collars. Both ends feature blunt hexagonal basalt stone caps inlaid with glowing ochre-amber mineral seams.
 - **Cast Trail / Idle Aura:** Tiny pebbles and ochre dust orbit the upper basalt cap when charged.
 - **SFX Signature:** Heavy stone-on-stone thud and deep resonant hum.

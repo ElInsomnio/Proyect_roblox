@@ -42,6 +42,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/bastion_tower_shield_mace.jpg)
 - **Model & Rarity Variants:** Tall octagonal iron-and-oak tower shield trimmed in brass rivets + flanged steel mace.
 - **Slash Trails & Impact VFX:** Blunt white shockwave rings on shield slams and metallic spark showers whenever bolts ricochet off the shield face.
 - **SFX Signature:** Heavy armored clang, deep shield-bash thump, and metallic ricochets.

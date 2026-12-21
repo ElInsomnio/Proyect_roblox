@@ -41,6 +41,7 @@ tags:
 ---
 
 ## 3. Visual Design & VFX Plan (Roblox)
+![Blender Reference](../../Assets/Weapon%20Prototypes/Melee/galewind_halberd.jpg)
 - **Model & Rarity Variants:** Ash polearm topped with a crescent axe-blade and elongated steel spear tip; higher tiers gain mint-silver wind engravings.
 - **Slash Trails & Impact VFX:** Sharp piercing wind cones at the spear tip during thrusts and circular wind rings during *Whirling Deflection*.
 - **SFX Signature:** Whipping polearm spin and sharp lance-thrust air cracks.
