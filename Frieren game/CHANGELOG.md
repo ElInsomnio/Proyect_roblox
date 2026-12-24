@@ -16,6 +16,17 @@ tags:
 
 ---
 
+## [2026-12-23] — 5 Initial Areas Overhaul & Visual Concept Sheets
+Replaced the previous broad macro-regions (*Central Lands*, *Granat Frontier*, *Frostpeaks*, *Ausserst*, *Deep North*) with **5 focused Initial Areas (Levels `1–18`)**, each featuring a dedicated note, top-down Mermaid zone layout, Roblox lighting/terrain direction, detailed enemy roster, and generated environment concept art in `Assets/Areas/`:
+- **[[Area 1 - Meadowvale Haven]]** (`Lv. 1–3`) — Safe village hub & tutorial grounds (*Wooden Sparring Automaton*, *Stray Briar Boar*) + `area_1_meadowvale_haven.jpg`.
+- **[[Area 2 - Whispering Birchwood]]** (`Lv. 3–7`) — Silver birch forest (*Shadow-Mane Wolf*, *Rogue Hedge-Mage*, *Thorny Treant Sapling*, *Alpha Gale-Wolf*) + `area_2_whispering_birchwood.jpg`.
+- **[[Area 3 - Mossbound Sunken Ruins]]** (`Lv. 7–11`) — Overgrown ruins & crypt (*Ruin Stone Sentinel*, *Animated Knight Husk*, *Mimic Chest*, Mini-Boss *Vault Overseer Construct*) + `area_3_mossbound_ruins.jpg`.
+- **[[Area 4 - Amberleaf Gorge & Watchtower]]** (`Lv. 11–15`) — Autumn canyon & outpost (*Crag Sky-Stalker*, *Gorge Mercenary Vanguard*, *Cliffside Storm-Caller*, *Basalt Gargoyle*) + `area_4_amberleaf_gorge.jpg`.
+- **[[Area 5 - Seal of the Forgotten Sage]]** (`Lv. 15–18`) — Twilight boss plateau (*Sealed Acolyte Wisp*, *Sanctum Guardian Armor*, Major Boss *Vaelen, the Sealed Sage*) + `area_5_forgotten_sage_seal.jpg`.
+- Added **[[Areas Catalog.base]]** and updated [[World Map & Regions]], [[Enemies, Bosses & Dungeons]], [[Progression, Economy & Quests]], [[Development Roadmap (Step by Step)]], and [[00 - Project Index (GDD)]].
+
+---
+
 ## [2026-12-23] — Synced Vault & Weapon Prototype Completion (`652c50e` → `42a9cb1`)
 
 Pulled **5 commits** from `origin/main` into the local Obsidian vault and resolved a minor `graph.json` scale conflict cleanly. The design vault now stands at **25 Magic Weapons**, **25 Melee Weapons** (**50/50** with Blender reference sheets), and **50 Spells** across all 10 elements.

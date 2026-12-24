@@ -51,9 +51,9 @@ tags:
 - [[Spells Catalog.base]] — Filterable table of all 50 designed spells across all 10 elemental schools.
 
 ### 04 · World, Enemies & Progression
-- [[World Map & Regions]] — Progression from the Central Lands northward toward the Northern Plateau and Journey's End.
-- [[Enemies, Bosses & Dungeons]] — Mechanic-driven bosses, Mimic chests, and solo/party scaling.
-- [[Progression, Economy & Quests]] — Compact leveling (1–50), Class Rank Exams, and healthy gold sinks.
+- [[World Map & Regions]] — Overview of the **5 Initial Areas** (Levels `1–18`) + [[Areas Catalog.base]]: [[Area 1 - Meadowvale Haven]], [[Area 2 - Whispering Birchwood]], [[Area 3 - Mossbound Sunken Ruins]], [[Area 4 - Amberleaf Gorge & Watchtower]], and [[Area 5 - Seal of the Forgotten Sage]].
+- [[Enemies, Bosses & Dungeons]] — Detailed enemy rosters, Mimic chests, *Vault Overseer Construct*, and *Vaelen, the Sealed Sage*.
+- [[Progression, Economy & Quests]] — Compact leveling (1–50), Class Rank certifications, and healthy gold sinks.
 
 ### 05 · Roblox Studio Implementation
 - [[Roblox Technical Architecture]] — Luau client-server layout, `GetPartBoundsInBox`/Raycast hitboxes, FSM, and ProfileStore.
@@ -67,3 +67,4 @@ tags:
 - [[Spells Catalog.base]] — Browse all designed spells and prototype readiness.
 - [[Magic Weapons Catalog.base]] — Filter Staves, Rods, Croziers & Grimoire Foci by rarity and affinity.
 - [[Melee Weapons Catalog.base]] — Filter all Melee Weapon families by scaling, speed, and barrier shatter.
+- [[Areas Catalog.base]] — Browse the 5 Initial Areas by level range, biome, and key threat.

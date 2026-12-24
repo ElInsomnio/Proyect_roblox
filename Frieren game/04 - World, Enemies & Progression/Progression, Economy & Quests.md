@@ -23,11 +23,11 @@ The heart of the experience lies in **unhurried adventure and meaningful milesto
 - Roughly **half of your true strength** comes from player skill (*Parry*, positioning, Mana Suppression), **grimoire mastery**, and **upgraded gear**.
 
 ### Official Guild & Mage Rank Certifications
-To enter deeper Northern regions, players pass real trials:
-1. **Apprentice:** Access to the Central Lands.
-2. **3rd-Class Rank:** Practical field test in Granat (escort or threat elimination).
-3. **2nd-Class Rank:** Northern Frostpeaks survival & regional boss clear.
-4. **1st-Class Rank *(Endgame)*:** Clear the **Ausserst Trials** (Gale-Bird capture + Mirror Warden labyrinth + Grandmaster evaluation). Grants full Deep North access plus **1 rare privilege spell/passive** from the Grand Archive.
+Players earn rank certifications by clearing real milestones across the **5 Initial Areas** (and future regions beyond):
+1. **Apprentice:** Starting rank in [[Area 1 - Meadowvale Haven]] and [[Area 2 - Whispering Birchwood]].
+2. **3rd-Class Rank:** Clear [[Area 3 - Mossbound Sunken Ruins]] (*Vault Overseer Construct*) and complete field errands.
+3. **2nd-Class Rank:** Survive [[Area 4 - Amberleaf Gorge & Watchtower]] and defeat **Vaelen, the Sealed Sage** in [[Area 5 - Seal of the Forgotten Sage]].
+4. **1st-Class Rank *(Future Expansion)*:** Reserved for high-tier Continental Trials once regions beyond Area 5 are added.
 
 ---
 

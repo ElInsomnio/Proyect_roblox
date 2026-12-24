@@ -1,0 +1,28 @@
+filters:
+  and:
+    - file.ext == "md"
+    - type == "area"
+properties:
+  area_order:
+    displayName: "#"
+  level_range:
+    displayName: Level
+  biome:
+    displayName: Biome
+  zone_type:
+    displayName: Type
+  boss_or_elite:
+    displayName: Key Threat
+  status:
+    displayName: Status
+views:
+  - type: table
+    name: Initial 5 Areas
+    order:
+      - area_order
+      - file.name
+      - level_range
+      - biome
+      - zone_type
+      - boss_or_elite
+      - status

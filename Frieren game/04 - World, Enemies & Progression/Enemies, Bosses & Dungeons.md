@@ -12,48 +12,52 @@ tags:
 
 # Enemies, Bosses & Dungeons
 
-Every enemy and boss is built around **readable telegraphs**, **tactical weaknesses**, and **active combat interaction**—never bloated HP sponges.
+Every enemy across the **5 Initial Areas** is built around **readable telegraphs**, **tactical weaknesses**, and **active combat interaction**—never bloated HP sponges.
 
 ---
 
-## 1. Common & Elite Enemies
+## 1. Zone Enemy Summary
 
-| Enemy | Region | Behavior & Counterplay |
+| Enemy | Area | Combat Role & Counterplay |
 | :--- | :--- | :--- |
-| **Shadow Wolf** | Central Lands | Hunts in packs and circles targets; pounces are cleanly punishable with **Parry (`F`)**. |
-| **Ruin Golem** | Mossbound Ruins | Resistant to light energy darts; weak to heavy **Strength** weapons and **[[Basalt]]** physical mass. |
-| **Immortal Armor** | Granat Domain | Wields varied melee styles; breaks down quickly once its **Posture** is shattered. |
-| **Mimic Chest *(Iconic)*** | Worldwide | Mixed into real chests (`70%` real / `30%` Mimic; detectable via Folklore inspection or subtle audio). Triggers a quick escape mini-game or lets an ally pull you free for funny/rare loot. |
-| **Frost Wyvern** | Frostpeaks | Dive-bombs from above; knock it out of the sky with well-aimed [[Aether Lance]] or heavy charged Weapon Arts. |
+| **Wooden Sparring Automaton** | [[Area 1 - Meadowvale Haven]] | Non-lethal trainer; cycles block, overhead swing (`0.6s` flash), and light Aether bolt to teach M2, Parry, and Spell Parry. |
+| **Stray Briar Boar** | [[Area 1 - Meadowvale Haven]] | Telegraph dust charge (`0.7s`); cleanly parried (`F`) or sidestepped (`Q`). |
+| **Shadow-Mane Wolf** | [[Area 2 - Whispering Birchwood]] | Pack flanker with telegraphed lunge bite; weak to timed parry and sweeping M1s. |
+| **Rogue Hedge-Mage** | [[Area 2 - Whispering Birchwood]] | Fires 2-bolt [[Aether Lance]] bursts and raises [[Prismatic Aegis]]; shatter with heavy melee or [[Basalt Ram]]. |
+| **Thorny Treant Sapling** | [[Area 2 - Whispering Birchwood]] | Slow bark brute; takes `+25%` bonus damage from **[[Ember]]**. |
+| **Alpha Gale-Wolf *(Elite)*** | [[Area 2 - Whispering Birchwood]] | Buffs pack speed and uses double gale-dash claws; ambush with [[Stillness Veil]] or parry the 2nd dash hit. |
+| **Ruin Stone Sentinel** | [[Area 3 - Mossbound Sunken Ruins]] | Resistant (`-35%`) to light energy darts; weak to heavy **Strength** weapons and [[Basalt Ram]]. |
+| **Animated Knight Husk** | [[Area 3 - Mossbound Sunken Ruins]] | Technical shield-and-sword duelist (`M1-M1-M2`); punish its M2 finisher or guard-break it. |
+| **Mimic Chest *(Iconic)*** | [[Area 3 - Mossbound Sunken Ruins]] | Disguised in `30%` of ruin chests; spotted via Folklore inspection or subtle breathing audio. |
+| **Crag Sky-Stalker** | [[Area 4 - Amberleaf Gorge & Watchtower]] | Dive-bombs from cliffs; hit mid-dive with [[Aether Lance]] or [[Galewind Halberd]] for an instant **Air Knockdown**. |
+| **Gorge Mercenary Vanguard** | [[Area 4 - Amberleaf Gorge & Watchtower]] | Uses **Feints** (`50%` on first M2) and sweeping bridge cleaves; read real audio cues or slow with [[Frost Shards]]. |
+| **Cliffside Storm-Caller** | [[Area 4 - Amberleaf Gorge & Watchtower]] | Casts [[Stormburst]] ground triangles (`0.95s` warning); dash clear or snipe off tower ledges. |
+| **Basalt Gargoyle *(Elite)*** | [[Area 4 - Amberleaf Gorge & Watchtower]] | Wing-gust pushback & obsidian tail slam; stay centered and shatter with heavy blunt/axe weapons. |
+| **Sealed Acolyte Wisp & Guardian Armor** | [[Area 5 - Seal of the Forgotten Sage]] | Pre-boss stairway minions & gatekeeper teaching clean orb parries and sword exchanges. |
 
 ---
 
-## 2. Mechanic-Driven Major Bosses
+## 2. Major & Mini-Boss Encounters
 
-### 1. Qual, the Sealed Sage *(Central Lands Gatekeeper)*
-- **Signature Mechanic:** Fires piercing ancient energy bolts that punch straight through standard melee blocks.
-- **How to Beat:** Teaches solo players and squads to rely on **[[Prismatic Aegis]]** (or precise melee *Spell Parry*) while rotating pressure to break his posture.
-- **Reward:** Unlocks advanced [[Aether Lance]] mastery and arcane research cores.
+### 1. Vault Overseer Construct *(Area 3 Mini-Boss)*
+- **Where:** Inner Crypt Hall of [[Area 3 - Mossbound Sunken Ruins]].
+- **Mechanics:** Alternates heavy shield-arm slams with a sweeping cyan Aether beam (`1.0s` charge). At `<50%` HP, raises [[Prismatic Aegis]] while summoning stone cover pillars.
+- **Counterplay:** Hide behind pillars during the beam, then break its barrier with heavy melee or [[Basalt Ram]] for a Riposte window.
 
-### 2. Aura, the Scale Sovereign *(Granat Region Boss)*
-- **Signature Mechanic — *Scales of Dominion*:** Periodically compares apparent mana pressure or channels a soul-domination tether. Maintaining strong **Mana Suppression** ([[Stillness Veil]]) or shattering her puppet chains in a squad reverses the tether and stuns her for `4s`.
-- **Sub-Bosses:** *Weapon Mimic Duelist* (agile melee copycat) and *Crimson Caster* (mid-range [[Umbra]] pressure).
-
-### 3. Solar Dragon *(Frostpeaks World / Squad Boss)*
-- **Signature Mechanic:** Near-impervious front scales against weak slashes. Squads must crack chest plates with heavy weapons/[[Basalt]] magic or bait its long-telegraphed breath attack to strike its exposed core.
-
-### 4. The Mirror Warden *(1st-Class Exam Dungeon Boss)*
-- **Signature Mechanic — *Build Cloning*:** Generates spectral clones mirroring the **exact weapons, spells, and attributes** of the players entering the chamber. Solo players must outsmart their own build; parties win by **swapping matchups** (melee fighter duels the mage clone while the mage kites the melee clone) or locating the hidden mirror core.
+### 2. Vaelen, the Sealed Sage *(Area 5 Major Boss)*
+- **Where:** Central Amphitheater of [[Area 5 - Seal of the Forgotten Sage]].
+- **Signature Mechanic:** Fires piercing ancient Aether bolts that punch straight through normal weapon blocks. In Phase 2 (`<55%`), channels a `1.1s` telegraphed Focused Lance Beam flanked by twin rune arrays.
+- **Counterplay:** Forces players/parties to deploy **[[Prismatic Aegis]]**, time **Spell Parries (`F`)**, or use the 4 destructible arena pillars while melee frontliners shatter his `220` Posture bar.
 
 ---
 
-## 3. Dungeon Design Philosophy
-- Dungeons combine **environmental rune puzzles**, limited campfire checkpoints, and multi-phase bosses.
-- Dynamic scaling keeps every dungeon clearable **Solo or in 2–4 Player Parties**.
+## 3. Mini-Dungeon Design Philosophy
+- Ruins and sanctums combine **environmental rune switches**, campfire checkpoints, and dynamic scaling so encounters stay fair **Solo or in 2–4 Player Parties**.
 
 ---
 
 ## Related
 - [[World Map & Regions]]
+- [[Areas Catalog.base]]
 - [[Fluid Combat System]]
 - [[Progression, Economy & Quests]]

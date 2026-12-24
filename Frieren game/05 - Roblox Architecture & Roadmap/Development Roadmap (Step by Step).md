@@ -39,30 +39,29 @@ tags:
 
 ---
 
-## Phase 3: First Playable Region (Vertical Slice)
+## Phase 3: Initial Playable Areas 1–3 (Vertical Slice)
 **Goal:** A compact, polished slice of the world playable start-to-finish.
-- [ ] Build **Region 1: Central Lands** (Starter Village, Mossbound Ruins, campfires).
-- [ ] Enemy AI: Shadow Wolf, Ruin Golem, and **Mimic Chest** event.
-- [ ] First Major Boss: **Qual, the Sealed Sage** (teaches barrier & parry fundamentals).
+- [ ] Build **[[Area 1 - Meadowvale Haven]]**, **[[Area 2 - Whispering Birchwood]]**, and **[[Area 3 - Mossbound Sunken Ruins]]**.
+- [ ] Enemy AI: Briar Boar, Shadow-Mane Wolf, Rogue Hedge-Mage, Ruin Stone Sentinel, **Mimic Chest**, and **Vault Overseer Construct** mini-boss.
 - [ ] First 5 Quests: 2 story quests + 3 village errands unlocking **[[Ephemeral Garden]]** and early Folklore.
 - [ ] Clean UI: Combat HUD, Grimoire spellbook, attribute panel, NPC dialogue.
 
 ---
 
-## Phase 4: Arsenal Expansion & Granat Frontier
-**Goal:** Build variety and co-op depth.
-- [ ] Complete all 6 weapon families (Spear, Twin Daggers, Greatsword, Staff) + Mana Imbuements.
-- [ ] Add **[[Radiance]]** ([[Dawn Relief]]) and **[[Ember]]** ([[Crucible Wave]]).
-- [ ] Build **Granat Frontier** + **3rd-Class Rank Trial** + Blacksmith upgrades.
-- [ ] Region Boss: **Aura, the Scale Sovereign** (with sub-bosses).
+## Phase 4: Arsenal Expansion & Areas 4–5
+**Goal:** Build variety, verticality, and the first major boss climax.
+- [ ] Expand weapon families and spells (including [[Radiance]], [[Ember]], [[Storm]]).
+- [ ] Build **[[Area 4 - Amberleaf Gorge & Watchtower]]** and **[[Area 5 - Seal of the Forgotten Sage]]**.
+- [ ] Implement **3rd-Class & 2nd-Class Rank Trials** + Blacksmith upgrades.
+- [ ] Major Area 5 Boss: **Vaelen, the Sealed Sage** (tests [[Prismatic Aegis]] and Spell Parries).
 - [ ] Closed Alpha playtest with players to gather PvE/PvP balance metrics.
 
 ---
 
-## Phase 5: Frostpeaks, Ausserst & Endgame Beta
-**Goal:** Full content loop and Public Beta launch.
-- [ ] Build **Frostpeaks** (cold survival mechanics + Solar Dragon boss).
-- [ ] Build **Ausserst** and the **1st-Class Rank Dungeon** (*The Mirror Warden*).
+## Phase 5: Future Regions Beyond Area 5 & Public Beta
+**Goal:** Expand northward past the 5 initial areas and launch Public Beta.
+- [ ] Design & build mid/late-game Northern regions beyond [[Area 5 - Seal of the Forgotten Sage]].
+- [ ] Add **1st-Class Rank Trials** and endgame dungeons.
 - [ ] Unlock **Fiend** race with full faction rules and [[Umbra]] spells.
 - [ ] Final polish: VFX optimization, spatial SFX/music, anti-exploit hardening, **Public Beta**.
 

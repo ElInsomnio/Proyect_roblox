@@ -5,65 +5,45 @@ status: complete
 priority: high
 tags:
   - map
-  - regions
+  - areas
   - exploration
 ---
 
-# World Map & Regions
+# World Map & Initial Areas
 
-> [!tip] World Structure
-> The continent follows a **northward expedition toward Journey's End**. Instead of disconnected floating islands, it is a cohesive progression of atmospheric biomes, bustling towns, forgotten ruins, and traveler campfires.
+> [!tip] Current World Scope (5 Initial Areas)
+> Replaced the previous broad macro-regions with **5 focused, interconnected Initial Areas** (Levels `1–18`). Each zone has its own visual identity, top-down layout, and tactical enemy roster designed for gradual mastery of combat, **Parry (`F`)**, **[[Prismatic Aegis]]**, and **[[Stillness Veil]]**.
 
 ```mermaid
 flowchart LR
-    Z1["1. Central Lands\n(Starter Village & Mossy Ruins)"] --> Z2["2. Northern Border\n(Granat Citadel & Canyons)"]
-    Z2 --> Z3["3. Frostpeaks & Plateaus\n(Snow Shelters & Dragon Nest)"]
-    Z3 --> Z4["4. Ausserst City\n(Mage Association & Rank Trials)"]
-    Z4 --> Z5["5. Deep North\n(Fiend Strongholds & Journey's End)"]
+    A1["Area 1: Meadowvale Haven\n(Lv. 1–3 · Safe Hub & Tutorial)"] --> A2["Area 2: Whispering Birchwood\n(Lv. 3–7 · Forest & Skirmishes)"]
+    A2 --> A3["Area 3: Mossbound Sunken Ruins\n(Lv. 7–11 · Ruins & Mini-Boss)"]
+    A3 --> A4["Area 4: Amberleaf Gorge & Watchtower\n(Lv. 11–15 · Canyon & Aerials)"]
+    A4 --> A5["Area 5: Seal of the Forgotten Sage\n(Lv. 15–18 · Major Boss Sanctum)"]
 ```
 
 ---
 
-## 1. Region 1: The Central Lands *(Apprentice Tier)*
-- **Atmosphere:** Sunlit meadows, timber-and-stone villages, overgrown hero statues, and quiet ancient ruins.
-- **Key Locations:**
-  - *Starter Village:* Blacksmith, inn, village errand board, and combat/suppression mentor.
-  - *Mossbound Ruins:* Early monsters (Shadow Wolves, Stone Sentinels), treasure chests (including your first **Mimic Chest**), and an ancient seal housing **Qual, the Sealed Sage**.
+## The 5 Initial Areas
 
-## 2. Region 2: Granat Frontier *(3rd–2nd Class Tier)*
-- **Atmosphere:** Fortified stone city, autumn forests, rocky gorges, and watchtowers.
-- **Key Locations:**
-  - *Granat Citadel:* Guild outpost, trade hub, and story quests centered on deceptive truces with Fiends.
-  - *Mistbound Domain:* Ruined battlefield patrolled by animated armor knights leading to **The Scale Sovereign**.
-- **Regional Twist:** Patrol routes where **Mana Suppression** ([[Stillness Veil]]) lets you bypass tough squads or set up ambushes.
-
-## 3. Region 3: Frostpeaks & Northern Plateaus *(2nd Class Tier)*
-- **Atmosphere:** Deep snowdrifts, dynamic blizzards, warm wooden lodges with hearths, and jagged cliffs.
-- **Key Locations:**
-  - *Snowvalley Outpost:* Rescue missions, camp cooking/tea buffs, Glacial Steel smithing.
-  - *Solar Wyrm's Roost:* Open boss arena guarding mythic grimoires.
-- **Regional Twist:** **Extreme Cold** slowly drains stamina regeneration unless countered with winter gear, campfires, inn buffs, or Folklore/Ember warmth.
-
-## 4. Region 4: Ausserst, City of Magic *(1st Class Exams)*
-- **Atmosphere:** Grand academic metropolis and fortified walls housing the Continental Mage Association.
-- **Key Locations:**
-  - *Association Hall:* Registration for **1st-Class Rank Trials**.
-  - *Trial Forest:* Instanced PvE/optional PvPvE zone requiring quiet mana suppression to capture elusive *Gale-Birds*.
-  - *Sunken King's Tomb:* Deep labyrinth dungeon culminating in **The Mirror Warden**.
-
-## 5. Region 5: Deep North — Road to Journey's End *(Endgame)*
-- **Atmosphere:** Desolate battlefields, ruined fortresses, arcane auroras, and Fiend General territories (including gilded petrified ruins).
-- **Content:** Cooperative raids, world bosses, mythic relic hunts, and endgame rank challenges.
+| # | Area | Level | Biome | Key Threat / Boss |
+| :-: | :--- | :-: | :--- | :--- |
+| 1 | **[[Area 1 - Meadowvale Haven]]** | `1–3` | Meadow Valley & Village | Wooden Sparring Automaton *(Tutorial)* |
+| 2 | **[[Area 2 - Whispering Birchwood]]** | `3–7` | Silver Birch Forest | Alpha Gale-Wolf *(Zone Elite)* |
+| 3 | **[[Area 3 - Mossbound Sunken Ruins]]** | `7–11` | Sunken Limestone Ruins | Vault Overseer Construct *(Mini-Boss)* |
+| 4 | **[[Area 4 - Amberleaf Gorge & Watchtower]]** | `11–15` | Autumn Sandstone Gorge | Basalt Gargoyle *(Tower Elite)* |
+| 5 | **[[Area 5 - Seal of the Forgotten Sage]]** | `15–18` | Misty Twilight Plateau | **Vaelen, the Sealed Sage** *(Major Boss)* |
 
 ---
 
 ## Travel & Discovery Rewards
-- **Carriages & Camps:** Unlock fast-travel routes between visited towns, with optional scenic foot travel and dynamic road encounters.
-- **World Curiosity:** Cleaning overgrown hero statues or solving environmental rune puzzles awards lore fragments, mastery XP, and **[[Folklore]]** grimoires.
+- **Campfires & Inns:** Resting at Meadowvale Inn or the Amberleaf Plateau Campfire sets your respawn point and grants brief out-of-combat recovery buffs.
+- **World Curiosity:** Polishing overgrown hero statues or solving rune obelisk switches awards lore fragments, mastery XP, and **[[Folklore]]** grimoires.
 
 ---
 
 ## Related
+- [[Areas Catalog.base]]
 - [[Enemies, Bosses & Dungeons]]
 - [[Progression, Economy & Quests]]
 - [[00 - Project Index (GDD)]]
