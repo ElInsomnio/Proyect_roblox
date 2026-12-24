@@ -33,6 +33,7 @@ tags:
 
 ### 00 · Overview & Benchmarks
 - [[00 - Benchmarks & Similar Roblox RPGs]] — Analysis of *Deepwoken*, *Arcane Odyssey*, *Pilgrammed*, *Rune Slayer*, and *Type Soul* (what to adopt vs. avoid).
+- [[CHANGELOG]] — Full chronological log of GitHub syncs, new weapons, spells, and 3D prototype additions.
 
 ### 01 · Combat & Core Mechanics
 - [[Fluid Combat System]] — Controls, combos, parry, posture, feints, hitstop, and combat feel.
@@ -44,10 +45,10 @@ tags:
 - [[Builds & Attributes System]] — Free-form attributes with soft caps and 6 viable archetype builds.
 
 ### 03 · Weapons, Elements & Spells
-- [[Melee Weapons & Styles]] — 11 melee weapon classes (Light Swords, Greatswords, Shields, Spears, War Scythes, Chain Gauntlets, Mauls, Relic Blades, etc.) + [[Melee Weapons Catalog.base]].
-- [[Magic & Grimoire System]] — Grimoire learning, spell slots, and 8 varieties of Staves, Rods & Grimoire Foci + [[Magic Weapons Catalog.base]].
+- [[Melee Weapons & Styles]] — 25 melee weapon classes (Swords, Greatswords, Shields, Spears, Scythes, Whips, Gauntlets, Mauls, Relic Blades, etc.) + [[Melee Weapons Catalog.base]].
+- [[Magic & Grimoire System]] — Grimoire learning, spell slots, and 25 varieties of Staves, Wands, Croziers, Grimoires & Orb Foci + [[Magic Weapons Catalog.base]].
 - [[Elements Master List]] — 10-element roster, reactions, and original Roblox VFX palettes.
-- [[Spells Catalog.base]] — Filterable table of the 10 core spells ([[Aether Lance]], [[Prismatic Aegis]], [[Stillness Veil]], [[Stormburst]], [[Crucible Wave]], [[Basalt Ram]], [[Frost Shards]], [[Zephyr Ascent]], [[Dawn Relief]], [[Ephemeral Garden]]).
+- [[Spells Catalog.base]] — Filterable table of all 50 designed spells across all 10 elemental schools.
 
 ### 04 · World, Enemies & Progression
 - [[World Map & Regions]] — Progression from the Central Lands northward toward the Northern Plateau and Journey's End.
