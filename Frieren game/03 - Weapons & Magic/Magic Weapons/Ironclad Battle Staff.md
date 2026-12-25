@@ -41,7 +41,7 @@ tags:
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
 ![Blender Reference](../../Assets/Weapons/ironclad_battle_staff.jpg)
-- **3D Model Silhouette:** Heavy dark-walnut pole reinforced with riveted bronze bands, an armored octagonal iron cap at the bottom, and a caged amber gem at the head.
+- **3D Model Silhouette:** A slender, reinforced dark-walnut combat staff with engraved antique-steel ferrules, a stitched brown leather grip, and an open forged-iron ring finial framing a single warm amber jewel.
 - **Cast Trail / Idle Aura:** Sparks of friction and warm bronze trails on melee swings.
 - **SFX Signature:** Heavy solid wood-and-steel thuds mixed with low resonant stone chimes.
 

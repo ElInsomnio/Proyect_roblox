@@ -41,7 +41,7 @@ tags:
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
 ![Blender Reference](../../Assets/Weapon%20Prototypes/Magic/hearthstone_ember_rod.jpg)
-- **3D Model Silhouette:** A stout 20-inch blackened wrought-iron rod with a riveted copper grip ring and a slotted iron lantern-cage head housing a glowing orange hearth-coal shard.
+- **3D Model Silhouette:** A compact, refined walnut-and-bronze traveler's rod with a stitched leather grip and a delicate open-work brass lantern-scroll head cradling a warm glowing amber hearth-crystal.
 - **Cast Trail / Idle Aura:** Tiny rising orange embers drift lazily from the slotted cage when idle.
 - **SFX Signature:** Dry crackle of glowing charcoal and metallic clink.
 - **AI 3D/Image Reference Prompt:**

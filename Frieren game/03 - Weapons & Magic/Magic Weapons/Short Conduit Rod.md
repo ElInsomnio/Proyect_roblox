@@ -41,7 +41,7 @@ tags:
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
 ![Blender Reference](../../Assets/Weapons/short_conduit_rod.jpg)
-- **3D Model Silhouette:** `1.8-stud` dark ebony rod wrapped in silver wire spirals, ending in a sharp twin-pronged obsidian tip.
+- **3D Model Silhouette:** A slender `16-inch` dark ebony duelist wand with fine silver-wire spiral inlays along the grip, ending in a graceful twin-scroll obsidian finial holding a tiny plum-violet jewel.
 - **Cast Trail / Idle Aura:** Crisp violet-silver sparks trace tight circles around the caster's wrist during combos.
 - **SFX Signature:** Snappy whip-like crackle on release.
 

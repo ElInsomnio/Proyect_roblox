@@ -41,7 +41,7 @@ tags:
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
 ![Blender Reference](../../Assets/Weapon%20Prototypes/Magic/lunar_ringed_archstaff.jpg)
-- **3D Model Silhouette:** Dark mahogany-and-gold long staff featuring a **double-gimbal bronze ring assembly** slowly orbiting a faceted crimson-cobalt gem (distinct from any anime crescent-fork silhouette).
+- **3D Model Silhouette:** A slender mahogany-and-antique-gold European archstaff with a tied crimson-silk ribbon below the neck, crowned by a delicate double-gimbal astrolabe ring assembly slowly orbiting a single faceted crimson-cobalt jewel.
 - **Cast Trail / Idle Aura:** Rings accelerate smoothly during spell startups and emit subtle gold rune dust.
 - **SFX Signature:** Deep harmonic astrolabe resonance and crisp arcane pulse.
 

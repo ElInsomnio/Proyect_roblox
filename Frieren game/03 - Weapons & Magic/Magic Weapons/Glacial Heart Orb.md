@@ -42,7 +42,7 @@ tags:
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
 ![Blender Reference](../../Assets/Weapon%20Prototypes/Magic/glacial_heart_orb.jpg)
-- **3D Model Silhouette:** A faceted, semi-translucent glacial-ice sphere hovering above the caster's gauntlet, cradled by four floating silver-filigree snowflake talons that expand outward as spells charge. Inside the orb beats a slow, luminous pale-aether-blue crystal heart.
+- **3D Model Silhouette:** A clear, hand-cut crystal sphere encased in four delicate silver-filigree frost petals like a classical pocket-astrolabe, with a tiny luminous pale-blue sapphire heart glowing softly inside.
 - **Cast Trail / Idle Aura:** Delicate hexagonal frost crystals and cold mist drift downward from the hovering talons.
 - **SFX Signature:** Clear harmonic ice-chime and deep glacial groan.
 - **AI 3D/Image Reference Prompt:**

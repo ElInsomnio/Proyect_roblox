@@ -41,7 +41,7 @@ tags:
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
 ![Blender Reference](../../Assets/Weapon%20Prototypes/Magic/frostbitten_pine_staff.jpg)
-- **3D Model Silhouette:** A twisted dark-bark pine shaft dusted with permanent pale frost veins, topped by three jagged silver-wire prongs cradling an uncut hexagonal glacier-cyan ice crystal.
+- **3D Model Silhouette:** A slender, gracefully curved dark-pine traveler's staff dusted with pale frost along the grain, topped by three delicate silver-filigree leaf prongs cradling a single clear hexagonal glacier-cyan jewel.
 - **Cast Trail / Idle Aura:** Faint frost mist cascades downward from the crystal tip.
 - **SFX Signature:** Crisp crystalline crackle and wind-over-snow hush.
 - **AI 3D/Image Reference Prompt:**

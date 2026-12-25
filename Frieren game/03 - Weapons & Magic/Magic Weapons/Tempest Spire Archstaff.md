@@ -42,7 +42,7 @@ tags:
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
 ![Blender Reference](../../Assets/Weapon%20Prototypes/Magic/tempest_spire_archstaff.jpg)
-- **3D Model Silhouette:** A tall gunmetal-titanium archstaff with fluted wind-channels along the shaft. The head splits into three tall, inward-curving lightning-rod spires framing a levitating storm-cyan fulgurite diamond encircled by a spinning brass turbine ring.
+- **3D Model Silhouette:** A tall, graceful dark-walnut and brushed-silver archstaff with fine fluted brass inlays. The head splits into three slender, inward-curving antique-brass arcs framing a suspended storm-cyan diamond crystal, with a weathered indigo cloth ribbon tied below the collar.
 - **Cast Trail / Idle Aura:** Crackling cyan lightning arcs leap between the three spires while swirling wind-ribbons orbit the turbine ring.
 - **SFX Signature:** Deep sub-bass thunder rumble and high-pitched turbine whine.
 - **AI 3D/Image Reference Prompt:**

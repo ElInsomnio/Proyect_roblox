@@ -42,7 +42,7 @@ tags:
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
 ![Blender Reference](../../Assets/Weapon%20Prototypes/Magic/cinderforge_hammer_staff.jpg)
-- **3D Model Silhouette:** A heavy blackened-steel polearm shaft with heat-treated bronze grip bands. The head is a compact, boxy anvil-hammer with slotted side vents revealing a glowing magma-orange furnace core inside.
+- **3D Model Silhouette:** A slender, balanced blackened-ash war staff with antique-brass ferrules, stitched leather grip, and a graceful arched bronze forge-loop framing a single faceted magma-ruby jewel at the crown (classic medieval craftsmanship rather than a bulky club).
 - **Cast Trail / Idle Aura:** Heat-shimmer distortion and drifting cinder sparks rise from the hammer's side vents.
 - **SFX Signature:** Heavy anvil ring followed by a pressurized bellows hiss.
 - **AI 3D/Image Reference Prompt:**

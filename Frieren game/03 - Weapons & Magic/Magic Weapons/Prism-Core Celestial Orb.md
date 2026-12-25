@@ -44,7 +44,7 @@ tags:
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
 ![Blender Reference](../../Assets/Weapon%20Prototypes/Magic/prism_core_celestial_orb.jpg)
-- **3D Model Silhouette:** A floating, perfectly faceted prismatic-opal polyhedron hovering above the caster's palm, encircled by three thin, concentric white-gold gyroscope rings etched with celestial notches. A brilliant white-gold starlight core refracts subtle rainbow-prism beams from within.
+- **3D Model Silhouette:** A refined palm-sized celestial armillary sphere of antique white-gold rings etched with fine astronomical notches, suspending a single clear faceted prismatic opal core above the caster's palm.
 - **Cast Trail / Idle Aura:** Clean prismatic light-shards and white-gold dust orbit the spinning gyroscope rings in smooth geometric paths.
 - **SFX Signature:** Pure crystalline bell chord and celestial harmonic hum.
 - **AI 3D/Image Reference Prompt:**

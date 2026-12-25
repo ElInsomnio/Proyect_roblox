@@ -16,6 +16,13 @@ tags:
 
 ---
 
+## [2026-12-25] — Magic Weapons Visual Redesign (Classical European-Fantasy Vibe)
+Refined the visual silhouettes of **14 Magic Weapons** to match a slender, classical European medieval-anime traveler aesthetic (delicate open-work brass/silver frames, negative space, single faceted jewels, ribbons, and stitched leather—without copy-pasting any canonical anime staff):
+- **Updated 3D Model Silhouettes:** [[Cinderforge Hammer-Staff]], [[Tempest Spire Archstaff]], [[Stormvane Copper Staff]], [[Hearthstone Ember Rod]], [[Quarryman's Basalt Baton]], [[Ironclad Battle Staff]], [[Lunar Ringed Archstaff]], [[Crownwood Sovereign Staff]], [[Prism-Core Celestial Orb]], [[Frostbitten Pine Staff]], [[Glacial Heart Orb]], [[Onyx Eclipse Dual Wands]], [[World-Root Elder Grimoire]], and [[Short Conduit Rod]].
+- **Regenerated Blender Reference Renders (`v2`):** Updated `cinderforge_hammer_staff.jpg`, `stormvane_copper_staff.jpg`, `tempest_spire_archstaff.jpg`, and `glacial_heart_orb.jpg` in `Assets/Weapon Prototypes/Magic/` (remaining redesigned renders paused due to image generation quota reset).
+
+---
+
 ## [2026-12-23] — 5 Initial Areas Overhaul & Visual Concept Sheets
 Replaced the previous broad macro-regions (*Central Lands*, *Granat Frontier*, *Frostpeaks*, *Ausserst*, *Deep North*) with **5 focused Initial Areas (Levels `1–18`)**, each featuring a dedicated note, top-down Mermaid zone layout, Roblox lighting/terrain direction, detailed enemy roster, and generated environment concept art in `Assets/Areas/`:
 - **[[Area 1 - Meadowvale Haven]]** (`Lv. 1–3`) — Safe village hub & tutorial grounds (*Wooden Sparring Automaton*, *Stray Briar Boar*) + `area_1_meadowvale_haven.jpg`.

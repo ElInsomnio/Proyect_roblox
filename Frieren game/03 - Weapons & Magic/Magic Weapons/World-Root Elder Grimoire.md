@@ -43,7 +43,7 @@ tags:
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
 ![Blender Reference](../../Assets/Weapon%20Prototypes/Magic/world_root_elder_grimoire.jpg)
-- **3D Model Silhouette:** A massive, ancient tome with covers carved from petrified dark ironwood bark and reinforced with mossy basalt corner-plates. A glowing bioluminescent-emerald amber heartwood gem sits embedded in the front cover, surrounded by curling living root-tendrils that clasp the heavy parchment pages.
+- **3D Model Silhouette:** An antique calfskin-and-carved-oak grimoire bound with tarnished brass corner-clasps, fine botanical root filigree on the spine, and a single warm emerald-amber jewel set in the clasp.
 - **Cast Trail / Idle Aura:** Soft emerald spores and tiny golden root-runes float upward whenever the pages turn.
 - **SFX Signature:** Deep ancient timber creak, stone grind, and warm forest chime.
 - **AI 3D/Image Reference Prompt:**

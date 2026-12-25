@@ -41,7 +41,7 @@ tags:
 
 ## 3. Visual Silhouette & VFX Plan (Roblox)
 ![Blender Reference](../../Assets/Weapons/crownwood_sovereign_staff.jpg)
-- **3D Model Silhouette:** Tall gnarled silver-white crownwood staff topped with an intricate **three-tiered astral armillary crown** rotating softly around a miniature starlight core.
+- **3D Model Silhouette:** A tall, graceful pale-ivory crownwood archstaff inlaid with fine royal-indigo runes, topped with slender intertwined antique-gold filigree branches cradling a suspended starlight-indigo crystal.
 - **Cast Trail / Idle Aura:** Faint indigo-gold stardust drifts downward when standing still; suppresses cleanly when [[Stillness Veil]] is active.
 - **SFX Signature:** Deep celestial organ hum and crisp crystalline chime.
 
